@@ -2,10 +2,10 @@
 
 ## Datos de la Empresa
 * **Empresa:** IA Assist Solutions
-* **Socios:**
-* **CEO:**
-* **Empleados:**
-* **Cláusulas:**
+* **Socios:** Mario Arce
+* **CEO:** Emilce Robles
+* **Empleados:** Jenifer De Piano
+* **Cláusulas:** IAssist Solutions se compromete a proporcionar soluciones innovadoras de ciencia de datos para optimizar la toma de decisiones empresariales. Nuestro enfoque se basa en la confidencialidad y protección de datos, cumpliendo con las leyes de privacidad y ética en el uso de la información. Buscamos la excelencia en la calidad del servicio, fomentando la colaboración y la comunicación transparente con nuestros clientes. Nos comprometemos a trabajar con responsabilidad y cumplir con los estándares legales y regulatorios, promoviendo la transparencia y la divulgación en todas nuestras operaciones.
 
 ## 📌Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 Desarrollo grupal
