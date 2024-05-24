@@ -8,7 +8,10 @@
 * **Cláusulas:** IAssist Solutions se compromete a proporcionar soluciones innovadoras de ciencia de datos para optimizar la toma de decisiones empresariales. Nuestro enfoque se basa en la confidencialidad y protección de datos, cumpliendo con las leyes de privacidad y ética en el uso de la información. Buscamos la excelencia en la calidad del servicio, fomentando la colaboración y la comunicación transparente con nuestros clientes. Nos comprometemos a trabajar con responsabilidad y cumplir con los estándares legales y regulatorios, promoviendo la transparencia y la divulgación en todas nuestras operaciones.
 
 ## 📌Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
-Desarrollo grupal
+* Profesionales de Ciencia de Datos: Los profesionales que ejercen en el campo de la ciencia de datos, como analistas de datos, científicos de datos y otros especialistas en análisis y procesamiento de datos, pueden necesitar registrarse en el Colegio de Profesionales de Informática de la Provincia de Córdoba (CIIEC - Colegio de Ingenieros Especialistas de la Informática de Córdoba).
+* Empresas de Servicios Profesionales: Las empresas que proporcionan servicios profesionales en el campo de la ciencia de datos, como IA Assist Solutions, pueden requerir registros comerciales y/o matriculaciones ante la Dirección General de Rentas de la Provincia de Córdoba, así como también cumplir con otros requisitos específicos de registro comercial y fiscal.
+* CEO y Socios: Los directivos y socios de la empresa pueden necesitar cumplir con requisitos adicionales de registro o matriculación según las regulaciones provinciales aplicables a su función específica en la empresa.
+* Empleados: Los empleados de IA Assist Solutions podrían necesitar estar matriculados o registrados ante organismos provinciales competentes, dependiendo de la naturaleza de sus responsabilidades laborales y su área de especialización.
 
 ## 📌Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
 Desarrollo..
