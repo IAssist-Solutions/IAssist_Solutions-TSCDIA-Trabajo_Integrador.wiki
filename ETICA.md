@@ -14,7 +14,11 @@
 * Empleados: Los empleados de IA Assist Solutions podrían necesitar estar matriculados o registrados ante organismos provinciales competentes, dependiendo de la naturaleza de sus responsabilidades laborales y su área de especialización.
 
 ## 📌Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
-Desarrollo..
+En el caso de que un integrante del grupo no realice el trámite de matriculación requerido por la ley provincial 7642, podría enfrentar las siguientes penalidades:
+* Inhabilitación para ejercer la profesión: La ley podría contemplar la inhabilitación del profesional para ejercer la profesión en el ámbito provincial hasta que regularice su situación de matriculación.
+* Multa o sanción económica: El profesional podría ser objeto de una multa o sanción económica por no cumplir con los requisitos de matriculación establecidos en la ley.
+* Suspensión temporal de actividades: En casos graves de incumplimiento, las autoridades provinciales podrían ordenar la suspensión temporal de las actividades del profesional o la empresa en la provincia hasta que se regularice su situación de matriculación.
+* Responsabilidad legal: La falta de matriculación podría exponer al profesional a responsabilidad legal adicional, incluyendo demandas civiles o acciones legales por parte de terceros afectados
 
 ## 📌Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
 Desarrollo..
