@@ -45,7 +45,7 @@ Si la base de datos de la empresa es adulterada de manera externa a nivel nacion
   - Daños informáticos (Artículo 183 ter): Si la adulteración de la base de datos resulta en daños o destrucción de datos, programas o documentos almacenados en un sistema informático, este artículo podría ser aplicado para sancionar dicha conducta.
   - Estafa informática (Artículo 173 inciso 16): Si la adulteración de la base de datos se realiza con el propósito de obtener un beneficio económico ilícito para sí mismo o para otro, causando un perjuicio patrimonial a la empresa, esta disposición podría ser invocada para sancionar la conducta fraudulenta.
 
-## 📌Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
+## 📌Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y a quien.
 Cuando los programadores incurren en una negligencia se acude a la ley 7642; El que juzga y entiende el caso es el tribunal arbitral y de disciplina, pero a quien se acude es al Consejo Profesional de Ciencias Informáticas de la provincia de Córdoba.
 El profesional debe respetar las disposiciones y resoluciones de la asociación. 
 Se menciona en el articulo 2 de esta ley quienes son las personas competentes y cuales son los requisitos para ejercer profesionalmente. 
