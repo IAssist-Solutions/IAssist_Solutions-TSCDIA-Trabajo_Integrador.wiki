@@ -45,8 +45,7 @@ Si la base de datos de la empresa es adulterada de manera externa a nivel nacion
   - Daños informáticos (Artículo 183 ter): Si la adulteración de la base de datos resulta en daños o destrucción de datos, programas o documentos almacenados en un sistema informático, este artículo podría ser aplicado para sancionar dicha conducta.
   - Estafa informática (Artículo 173 inciso 16): Si la adulteración de la base de datos se realiza con el propósito de obtener un beneficio económico ilícito para sí mismo o para otro, causando un perjuicio patrimonial a la empresa, esta disposición podría ser invocada para sancionar la conducta fraudulenta.
 
-## 📌Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
-Desarrollo..
+## 📌Cuando los programadores incurren en una negligencia se acude a la ley 7642; El que juzga y entiende el caso es el tribunal arbitral y de disciplina pero a quien se acude es al Consejo Profesional de Ciencias Informáticas de la provincia de Córdoba.
 
 ## 📌Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
 Cuando un cliente toma la decisión de cambiar de proveedor, es esencial abordar esta transición con profesionalismo y transparencia para mantener la confianza. Proporcionar un cronograma claro y realista facilita la comprensión y planificación para ambas partes. Además, asegurarse de entregar toda la documentación relevante, como manuales, códigos fuente y contraseñas, garantiza una transición sin contratiempos.
@@ -54,3 +53,6 @@ Colaborar estrechamente con el nuevo proveedor y ofrecer ayuda técnica demuestr
 Desde una perspectiva legal, es fundamental revisar y cumplir con todas las obligaciones contractuales, así como manejar los datos del cliente de acuerdo con las leyes de protección de datos. Respetar los derechos de propiedad intelectual del cliente y mantener la confidencialidad de la información son aspectos críticos de esta transición.
 Informar claramente al equipo sobre la decisión del cliente y mantener una actitud positiva y profesional durante todo el proceso son clave para mantener la cohesión y la moral del equipo. Asignar tareas específicas y trabajar juntos para resolver cualquier problema que surja demuestra un compromiso con la eficacia y la profesionalidad.
 Reflexionar sobre las razones detrás del cambio de proveedor puede proporcionar valiosas lecciones para mejorar los servicios en el futuro. Solicitar feedback del cliente y mantener abierta la posibilidad de futuras colaboraciones ayuda a mantener una relación positiva y constructiva a largo plazo.
+
+
+## 📌
