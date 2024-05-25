@@ -47,6 +47,8 @@ Si la base de datos de la empresa es adulterada de manera externa a nivel nacion
 
 ## 📌Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
 Cuando los programadores incurren en una negligencia se acude a la ley 7642; El que juzga y entiende el caso es el tribunal arbitral y de disciplina pero a quien se acude es al Consejo Profesional de Ciencias Informáticas de la provincia de Córdoba.
+El profesional debe respetar las disposiciones y resoluciones de la asociación. 
+Manteniendo la buena conducta, el decoro y respeto por la profesión. 
 
 ## 📌Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
 Cuando un cliente toma la decisión de cambiar de proveedor, es esencial abordar esta transición con profesionalismo y transparencia para mantener la confianza. Proporcionar un cronograma claro y realista facilita la comprensión y planificación para ambas partes. Además, asegurarse de entregar toda la documentación relevante, como manuales, códigos fuente y contraseñas, garantiza una transición sin contratiempos.
