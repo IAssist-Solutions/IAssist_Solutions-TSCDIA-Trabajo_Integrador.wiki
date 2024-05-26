@@ -31,7 +31,28 @@ Teniendo en cuenta las leyes de la Protección de los Datos Personales (Ley 25.3
 * **Acciones Legales por Infracción a la Propiedad Intelectual:** Si la base de datos interna contiene información sujeta a derechos de propiedad intelectual, como software, diseños o contenidos creativos protegidos por la Ley 11.723, los otros miembros del grupo podrían emprender acciones legales por infracción a la propiedad intelectual contra el responsable de la divulgación ilegal de dicha información.
 
 ## 📌Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
-Desarrollo..
+Según la legislación de córdoba debería cumplirse la ley 7642
+
+El tribunal arbitral  y de Disciplina procederá a través de la denuncia realizada analizar y juzgar según las normas del código de ética, las faltas cometidas por el profesional contra el decoro y el ejercicio de la profesión.
+
+Se debe presentar por escrito nombres y datos del denunciante, la relación del hecho, la indicación del  autor y participes (si los hubiere), las pruebas que se dispongan, la constitución de un domicilio especial y la firma o las firmas de denunciantes. De no cumplir con estos requisitos el tribunal rechazara la denuncia sin mas tramite.
+
+El código penal argentino sanciona con fuerza de ley:
+
+“Ley de Protección de los Datos Personales” **Ley 25.326**
+
+Esta ley tiene como objeto proteger nuestros datos personales asentados en archivos, registros, bancos de datos, u otros medios técnicos de tratamiento de datos, sean éstos públicos, o privados destinados a dar informes, para garantizar el derecho al honor y a la intimidad de las personas, así como también el acceso a la información que sobre las mismas se registre.
+
+Para hacer valer esta ley se debe hacer la correspondiente denuncia y al denunciar se debe cumplir ciertos requisitos.
+
+La demanda deberá interponerse por escrito, individualizando con la mayor precisión posible el nombre y domicilio del archivo, registro o banco de datos y, en su caso, el nombre del responsable o usuario del mismo.
+
+En el caso de los archivos, registros o bancos públicos, se procurará establecer el organismo estatal del cual dependen.
+
+1. El accionante deberá alegar las razones por las cuales entiende que en el archivo, registro o banco de datos individualizado obra información referida a su persona; los motivos por los cuales considera que la información que le atañe resulta discriminatoria, falsa o inexacta y justificar que se han cumplido los recaudos que hacen al ejercicio de los derechos que le reconoce la presente ley.
+2. El afectado podrá solicitar que mientras dure el procedimiento, el registro o banco de datos asiente que la información cuestionada está sometida a un proceso judicial.
+3. El Juez podrá disponer el bloqueo provisional del archivo en lo referente al dato personal motivo del juicio cuando sea manifiesto el carácter discriminatorio, falso o inexacto de la información de que se trate.
+4. A los efectos de requerir información al archivo, registro o banco de datos involucrado, el criterio judicial de apreciación de las circunstancias requeridas en los puntos 1 y 2 debe ser amplio.
 
 ## 📌Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
 Si la base de datos de la empresa es adulterada de manera externa a nivel nacional, la empresa puede recurrir a la Ley de Protección de Datos Personales (Ley 25.326) y otras disposiciones legales relacionadas para respaldar sus acciones legales y proteger sus intereses:
