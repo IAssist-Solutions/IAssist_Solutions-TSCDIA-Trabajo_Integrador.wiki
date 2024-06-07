@@ -1,5 +1,4 @@
-# Desarrollo de la Evidencia 3 correspondiente a la materia de Etica y Deontología profesional
-Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente: 
+# Desarrollo de la Evidencia 3 correspondiente a la materia de Etica y Deontología profesional. Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente: 
 
 ## 1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
 
