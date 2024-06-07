@@ -7,7 +7,7 @@
 ## 3) Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
 ## 4) Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
-En este caso de adulteración de datos de una base de datos, las empresas pueden respaldarse en varios instrumentos legales internacionales y nacionales:
+En este caso de adulteración de datos de una base de datos, nuestra empresas puede respaldarse en varios instrumentos legales internacionales y nacionales:
 ### Convenio de Budapest sobre Ciberdelincuencia:
 * Descripción: Este es el primer tratado internacional que aborda los delitos informáticos y la evidencia electrónica, facilitando la cooperación internacional para combatir el ciberdelito, incluyendo la adulteración de datos.
 * Aplicación: En caso de que los datos de una base de datos sean adulterados de manera externa a nivel internacional, una empresa puede recurrir a los mecanismos de cooperación y asistencia previstos en el Convenio de Budapest. Las autoridades locales pueden solicitar ayuda a otros países signatarios para investigar y mitigar el ataque.
@@ -36,9 +36,9 @@ Para implementar la seguridad según la Ley de Protección de Datos Personales, 
 * Realizar auditorías periódicas para asegurar el cumplimiento continuo de las medidas de seguridad.
 
 ## 6) Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.
-Si un usuario denuncia a una empresa por la divulgación de sus datos personales, la legislación a la que podría recurrir incluye:
+Si un usuario denuncia a nuestra empresa por la divulgación de sus datos personales, la legislación a la que podría recurrir incluye:
 * **Ley de Protección de Datos Personales**: Es la ley principal que regula el tratamiento de datos personales y establece las obligaciones de las empresas para proteger dichos datos.
-### Para respaldarse jurídicamente, la empresa debe:
+### Para respaldarse jurídicamente, nuestra empresa debe:
 1. Consentimiento del Usuario:
   - Demostrar que el usuario dio su consentimiento explícito para el tratamiento y divulgación de sus datos personales.
 2. Medidas de Seguridad Adecuadas:
