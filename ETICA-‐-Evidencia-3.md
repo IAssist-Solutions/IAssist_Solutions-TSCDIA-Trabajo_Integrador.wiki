@@ -15,7 +15,7 @@ Hacer la mención de su "pie de imprenta". Se entiende por tal, la fecha, lugar,
 
 ## 2) Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software.
 
-La ley de Propiedad Intelectual podrá solicitar en jurisdicción comercial o penal el secuestro de las copias de fonogramas reproducidas ilícitamente y de los elementos de reproducción.
+Con la ley de Propiedad Intelectual se podrá solicitar en jurisdicción comercial o penal el secuestro de las copias de fonogramas reproducidas ilícitamente y de los elementos de reproducción.
 
 También se penará a la persona culpable de damnificar al propietario con una pena de 1 mes a 6 años o una multa.
 
