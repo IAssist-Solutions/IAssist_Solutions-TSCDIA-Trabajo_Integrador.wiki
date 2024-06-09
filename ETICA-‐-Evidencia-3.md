@@ -15,9 +15,17 @@ Hacer la mención de su "pie de imprenta". Se entiende por tal, la fecha, lugar,
 
 ## 2) Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software.
 
-Con la ley de Propiedad Intelectual se podrá solicitar en jurisdicción comercial o penal el secuestro de las copias de fonogramas reproducidas ilícitamente y de los elementos de reproducción.
+La Ley de Propiedad Intelectual puede salvaguardar al software a través de diferentes mecanismos y disposiciones legales. En el caso de la Ley 11.723 en Argentina, se incluyen disposiciones específicas para la protección de programas de computación. A continuación, se detallan algunas formas en las que la ley puede proteger el software:
 
-También se penará a la persona culpable de damnificar al propietario con una pena de 1 mes a 6 años o una multa.
+Registro en el Registro Nacional de Propiedad Intelectual: Según el artículo 53 de la Ley 11.723, la enajenación o cesión de un programa de computación debe inscribirse en el Registro Nacional de Propiedad Intelectual para que tenga validez. Esto garantiza que se reconozca legalmente la propiedad del software y los derechos asociados al mismo.
+
+Derechos de reproducción y licencia: El artículo 55 bis de la ley establece que la explotación de la propiedad intelectual sobre los programas de computación incluye contratos de licencia para su uso o reproducción. Esto permite al autor o titular del software controlar quién puede utilizarlo y en qué condiciones.
+
+Copia de salvaguardia: El artículo 6 de la Ley 11.723, incorporado por la Ley N° 25.036, establece que quien tenga una licencia para usar un programa de computación puede realizar una única copia de salvaguardia de los ejemplares originales del mismo. Esta medida protege al autor del software en caso de pérdida o daño del original.
+
+Derecho de oposición a la divulgación: El artículo 56 de la ley otorga al intérprete de una obra literaria o musical el derecho de oponerse a la divulgación de su interpretación si esta puede causar perjuicio a sus intereses artísticos. Este principio puede aplicarse a la protección de software en términos de su divulgación sin autorización.
+
+En resumen, la Ley de Propiedad Intelectual, como la Ley 11.723 en Argentina, proporciona un marco legal sólido para proteger los programas de computación y otros tipos de obras intelectuales. Estas disposiciones garantizan que los autores y titulares de software tengan los derechos necesarios para controlar su uso, reproducción y distribución, y puedan defender su propiedad intelectual contra posibles infracciones.
 
 ## 3) Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 Uno de los primeros paso sería recurrir a hacer una denuncia por negligencia para la cual se acude a la **ley 7642** y al consejo informático de córdoba.
