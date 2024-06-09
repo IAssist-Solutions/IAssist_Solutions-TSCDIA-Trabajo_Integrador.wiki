@@ -20,7 +20,7 @@ Con la ley de Propiedad Intelectual se podrá solicitar en jurisdicción comerci
 También se penará a la persona culpable de damnificar al propietario con una pena de 1 mes a 6 años o una multa.
 
 ## 3) Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
-Uno de los primeros paso sería recurrir a hacer una denuncia por negligencia para la cual se acude a la ley 7642 y al consejo informático de córdoba.
+Uno de los primeros paso sería recurrir a hacer una denuncia por negligencia para la cual se acude a la **ley 7642** y al consejo informático de córdoba.
 
 Otro paso seria: 
 
