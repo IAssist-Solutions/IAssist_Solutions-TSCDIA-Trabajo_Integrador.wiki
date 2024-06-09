@@ -22,7 +22,7 @@ También se penará a la persona culpable de damnificar al propietario con una p
 ## 3) Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 Uno de los primeros paso sería recurrir a hacer una denuncia por negligencia para la cual se acude a la **ley 7642** y al consejo informático de córdoba.
 
-Otro paso seria: 
+Otro paso seria recurrir a: 
 
 **Ley de Protección de Datos Personales (Ley 25.326)** garantiza derechos y obligaciones relacionados con el tratamiento de datos personales, incluyendo la seguridad y confidencialidad de los mismos, y establece sanciones para el incumplimiento de estas disposiciones. 
 
