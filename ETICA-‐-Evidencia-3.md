@@ -1,10 +1,40 @@
 # Desarrollo de la Evidencia 3 correspondiente a la materia de Etica y Deontología profesional. Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente: 
 
 ## 1) Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
+**Paso numero 1:** Depositar documentos y elementos que determine la reglamentación
 
-## 2) Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software
+Hacer la mención de su "pie de imprenta". Se entiende por tal, la fecha, lugar, edición y la mención del editor.
+
+**Paso numero 2:** Al presentarse a registrar la obra se le otorgará un recibo provisorio, con los datos, fecha y circunstancias que sirven para identificar la obra, haciendo constar su inscripción.
+
+**Paso numero 3:** Esperar que  El Registro Nacional de la Propiedad Intelectual publique diariamente en el Boletín Oficial, la nómina de las obras presentadas a inscripción
+
+**Paso numero 4:**  El Registro percibirá por la inscripción de toda obra los derechos o aranceles que fijará el Poder Ejecutivo 
+
+**Paso numero 5:** El Registro estará bajo la dirección de un abogado.
+
+## 2) Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software.
+
+La ley de Propiedad Intelectual podrá solicitar en jurisdicción comercial o penal el secuestro de las copias de fonogramas reproducidas ilícitamente y de los elementos de reproducción.
+
+También se penará a la persona culpable de damnificar al propietario con una pena de 1 mes a 6 años o una multa.
 
 ## 3) Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
+Uno de los primeros paso sería recurrir a hacer una denuncia por negligencia para la cual se acude a la ley 7642 y al consejo informático de córdoba.
+
+Otro paso seria: 
+
+**Ley de Protección de Datos Personales (Ley 25.326)** garantiza derechos y obligaciones relacionados con el tratamiento de datos personales, incluyendo la seguridad y confidencialidad de los mismos, y establece sanciones para el incumplimiento de estas disposiciones. 
+
+Se puede emprender acciones legales a través de **La Ley de Delitos Informáticos (Ley 26.388).**
+
+Las sanciones establecidas  incluyen desde multas económicas hasta penas de prisión, dependiendo de la gravedad de las circunstancias.
+
+En cuanto a lo internacional  en caso de que otro integrante del grupo reutilice el código para fines personales a nivel internacional, se puede recurrir al tenemos para respaldarnos con el convenio internacional de ciberdelincuencia. Este convenio establece las condiciones y obligaciones de confidencialidad que deben cumplir los miembros del grupo en relación con la información y los activos de la empresa, incluido el código desarrollado.
+
+El convenio de confidencialidad es un instrumento legal que protege los intereses de la empresa al establecer claramente las restricciones y responsabilidades de las partes involucradas en cuanto al uso y divulgación de la información confidencial. En caso de incumplimiento por parte de un miembro del grupo, **la empresa puede hacer valer sus derechos legales** y buscar compensación por los daños causados por la reutilización no autorizada del código.
+
+Es importante que la empresa cuente con asesoramiento legal especializado para garantizar que el convenio de confidencialidad sea sólido y cumpla con las leyes internacionales aplicables en caso de disputas legales.
 
 ## 4) Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 En este caso de adulteración de datos de una base de datos, nuestra empresas puede respaldarse en varios instrumentos legales internacionales y nacionales:
